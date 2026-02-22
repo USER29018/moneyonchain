@@ -1,0 +1,12 @@
+{
+  "medianizer": "0xB4A44672b55d66fAFA23b4F9Ba28c9C55F76fbfB",
+  "mocstate": "0x0adb40132cB0ffcEf6ED81c26A1881e214100555",
+  "governor": "0x4eAC4518e81B3A5198aADAb998D2610B46aAA609",
+  "admin": "0xffb65F6E24806B7e1A988EeD1Ad07BB2654fF695",
+  "proxyAddresses": {
+    "ProxyMoCMedianizer": "0x3Cdc0DbA0e52205bc92e5d0dA705a11bD7970D89"
+  },
+  "implementationAddresses": {
+    "ProxyMoCMedianizer": "0xFF9B789EAefDBc9ac917d84C3BC2aC99e3BEf6F4"
+  }
+}
